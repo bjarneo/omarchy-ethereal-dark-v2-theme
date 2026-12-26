@@ -2,9 +2,7 @@
 
 This theme pairs peach text and periwinkle accents with the original midnight blue of Ethereal. Each of the four Pristine wallpapers includes a silent intro.
 
-[![Starfall, Moonwell, Mothlight, Starlane](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Starfall, Moonwell, Mothlight, Starlane](screenshots/gallery.webp)
 
 ## Install
 
